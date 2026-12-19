@@ -1,4 +1,4 @@
 # Calculator_project
-Basic Calculator? OH! Hell Naaa.
+Advanced calculator, a collaborative project 
 
 Clone and...do the Math.
